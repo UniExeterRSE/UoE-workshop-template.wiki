@@ -14,7 +14,7 @@ The audience of this webpage includes
 
 This webpage template (and the ultimate workshop webpage) are built using Jekyll. To contribute to workshop development you will need a GitHub account and to be a member of the University of Exeter RSE Group organization (UniExeterRSE). The template is available as a repository and each workshop will require it's own repository that is generated from this template. To create a new workshop you need to select the green "Use this template"
 
-![This is an image](https://github.com/UniExeterRSE/UoE-workshop-template/blob/main/fig/use.png)
+![Use template](https://github.com/UniExeterRSE/UoE-workshop-template/blob/main/fig/use.png)
 
 This will launch a page where you can provide some of the initial details for the repository. Specifically you need to 
 
@@ -22,7 +22,10 @@ This will launch a page where you can provide some of the initial details for th
 * Provide a name for the workshop. Please using lowercase letters only and "-" instead of spaces (e.g. intro-to-r).
 * Select "Public" 
 
-You can then click the green "Create Repository" button.
+You can then click the green "Create Repository" button at the bottom.
+
+![Complete details](https://github.com/UniExeterRSE/UoE-workshop-template/blob/main/fig/details.png)
+
 
 
 ## Required Content
