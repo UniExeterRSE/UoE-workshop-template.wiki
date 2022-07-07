@@ -8,8 +8,6 @@ The audience of this webpage includes
 3. Individuals who want to follow the course is their own time. 
 4. Workshop leaders and helpers who are delivering the sessions.
 
-
-
 ## Creating a new workshop 
 
 This webpage template (and the ultimate workshop webpage) are built using Jekyll. To contribute to workshop development you will need a GitHub account and to be a member of the University of Exeter RSE Group organization (UniExeterRSE). The template is available as a repository and each workshop will require it's own repository that is generated from this template. To create a new workshop you need to select the green "Use this template"
@@ -28,7 +26,19 @@ You can then click the green "Create Repository" button at the bottom.
 
 
 
-## Required Content
+## Editing the workshop home page
+
+The content of the workshop home page can be editted in the `index.md` file in the main repository folder. 
+
+The sections which need to be completed include:
+* **Overview** 
+a short paragraph describing the concept of the workshop and who it is targeted at.
+* **At the end of this workshop you will be able to:**
+Provide a bullet point list of a handful Intended Learning Objective. Guidance on vocabulary for these can be found [here](https://as.exeter.ac.uk/tqae/qualityandstandards/programme-module-development/guidance/moduledescriptorguidance/9-intendedlearningoutcomes/).
+* **Pre-requisite knowledge**
+Detail knowledge that will be built on in this workshop. Ideally in the form of a workshop we offer or a list of skills. If this is a beginners workshop this should be None or minimal.
+
+## Adding content
 
 ## Adding a new page
 
