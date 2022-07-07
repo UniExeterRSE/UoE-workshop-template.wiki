@@ -24,19 +24,47 @@ You can then click the green "Create Repository" button at the bottom.
 
 ![Complete details](https://github.com/UniExeterRSE/UoE-workshop-template/blob/main/fig/details.png)
 
+## Publishing the webpage
 
+In order to make the webpage visible you need to tell GitHub which branch the webpage is located at. This can be changed in Settings, which can be selected as the option on the far right in the navigation menu towards the top of the page (see orange arrow below). Within Settings you need to navigate to the Pages tab, which is listed in the sidebar on the right as the last item under Code and Automation (see blue arrow below). 
+
+![Publish](https://github.com/UniExeterRSE/UoE-workshop-template/blob/main/fig/publish.png)
+
+If your page is published there will be a box, near the top, which displays the web address, an example of which is shown below.
+
+![Webpage box](https://github.com/UniExeterRSE/UoE-workshop-template/blob/main/fig/publish-banner.png) 
+
+If no such box is visible, then the **Source** is probably set to None. From the drop down menu select **main** branch and click save. The box should now appear.
+
+## Workshop webpage address
+
+https://uniexeterrse.github.io/<repository-name> 
 
 ## Editing the workshop home page
 
-The content of the workshop home page can be editted in the `index.md` file in the main repository folder. 
+The content of the workshop home page can be edited in the `index.md` file in the main repository folder. This can be edited directly on GitHub by clicking filename and then once the file in open, you can click the little pencil symbol in the top right corner of the file, to open edit mode. Alternatively you can clone the repository onto your computer and edit in a text editor of your choice. A review of markdown text edotors can be fond [here](https://opensource.com/article/21/10/markdown-editors).
+
+
+![Edit](https://github.com/UniExeterRSE/UoE-workshop-template/blob/main/fig/edit.png) 
 
 The sections which need to be completed include:
 * **Overview** 
 a short paragraph describing the concept of the workshop and who it is targeted at.
-* **At the end of this workshop you will be able to:**
+* **At the end of this workshop you will be able to**
 Provide a bullet point list of a handful Intended Learning Objective. Guidance on vocabulary for these can be found [here](https://as.exeter.ac.uk/tqae/qualityandstandards/programme-module-development/guidance/moduledescriptorguidance/9-intendedlearningoutcomes/).
 * **Pre-requisite knowledge**
 Detail knowledge that will be built on in this workshop. Ideally in the form of a workshop we offer or a list of skills. If this is a beginners workshop this should be None or minimal.
+* **Workshop Format** Complete the number of sessions the workshop will consist of. You also need to edit the address of the schedule page, by replacing "UoE-workshop-template" with your repository name.
+* **Upcoming course dates** If known add the date and location of the next workshop.
+* **Set-up instructions for attendees** The set up instructions are located on a separate page which is linked to from the home page. Here you just need to change the webpage address by replacing "UoE-workshop-template" with your repository name.
+* **Start course** This is a link to the course notes again you need to edit the link, by replacing "UoE-workshop-template" with your repository name.
+* **Follow up courses** Complete if appropriate. 
+* **Feedback** Check if there is a link to the feedback survey and if not please add.
+* **Acknowledgements** There is a separate page which lists all individuals who contributed to the development of the course. In this section please mention any resources that you used as the basis of the materials.
+
+
+
+
 
 ## Adding content
 
