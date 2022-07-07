@@ -63,19 +63,40 @@ Detail knowledge that will be built on in this workshop. Ideally in the form of 
 * **Acknowledgements** There is a separate page which lists all individuals who contributed to the development of the course. In this section please mention any resources that you used as the basis of the materials.
 
 
+## Adding Workshop Content
+
+Each workshop is organised into a series of sessions run on consecutive weeks. Each session is made up of a number of lessons or episodes. As a rough guide an episodes should last between 20-90 mins. The course content is built from these episodes, where each episode is a page. The episodes are numbered and are then dynamic stitched together in order. By specifying the length of each episode a schedule for the workshop is also automatically introduced. The course notes (i.e. episodes) are stored in the `_episodes` folder. You will see a series of files, including `01_intro.md`. The first episode for each workshop is an Introduction. There are some core elements that will be included in the Introduction for all workshops, which are already in this file, but if you need to add some specifics then please add them to this file. 
+
+The filename for all episodes is the format XX_name.md where XX is a two digit number used to specify the order of the lessons and the name, something to easily identify the content of each episode. As well as the Introduction episode, you have the file for the second episode already provided. Change the filename to something more useful, but keep the `02_`. You can then add the content to this file as required.
+
+To add new pages, create a new file in this folder, you will need to include the following at the top of each file.
+
+```
+---
+layout: page
+title: Introduction to ...
+order: 2
+session: 1
+length: 20
+toc: true
+--- 
+```
+
+Within this YAML header you need to edit
+
+* **title** change to a short title that will be displayed at the top of the page and in the schedule
+* **order** change number to reflect where in the episode order this episode occurs
+* **session** change number to reflect which session this episode occurs in
+* **length** change number to reflect length (in minutes) of this episode
 
 
+## Further technical details
 
-## Adding content
+The webpage is build using a combination of Jekyll, markdown and liquid. Jeykll expects some YAML front block to specify what to do with the page and what it should look like. It takes advantage of prescribed layouts for different pages. The front block can also contain variables which are used to dynamically create content. 
 
-## Adding a new page
-
-## Page types
+### Page types
 There are three different standardized layouts available
-1. home
-> This is for the workshop home page and contains all the important information for the course as well as links to other pages. It serves as a resource for individuals interested in the workshop and those signed up to attend. 
-2. page
-> This is for workshop content, where multiple pages are linked together in a specific order to build a workshop
-3. info_page
-> This is for supporting information that can be linked to from the home page.
+1. **home ** This is for the workshop home page and contains all the important information for the course as well as links to other pages. It serves as a resource for individuals interested in the workshop and those signed up to attend. 
+2. **page ** This is for workshop content, where multiple pages are linked together in a specific order to build a workshop
+3. **info_page ** This is for supporting information that can be linked to from the home page.
 
