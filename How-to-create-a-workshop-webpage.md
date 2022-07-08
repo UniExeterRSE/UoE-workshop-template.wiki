@@ -1,11 +1,11 @@
 # Workshop Webpages
 
-We have designed a standardized format for workshop information and materials. The workshop webpage is designed to contain all the necessary information for participants to learn more about what the workshop will involve and to participate. The webpage is very important because it is the legacy of the workshop and is what enables us to redeliver the same workshop with minimal effort, with potentially a new set of leaders and helpers. It is also an outward facing representation of the initiative and therefore sets the standard of what we want to achieve. 
+We have designed a standardized format for workshop information and materials. The workshop webpage is designed to contain all the necessary information for participants to learn more about what the workshop will involve. The webpage is very important because it is the legacy of the workshop and is what enables us to redeliver the same workshop with minimal effort, with potentially a new set of leaders and helpers. It is also an outward facing representation of the initiative and therefore sets the standard of what we want to achieve. 
 
 The audience of this webpage includes 
 1. Individuals interested in the workshop (who may or may not register).
-2. Participants who have signed up for the workshop and need to set their machine up, or want to follow the course notes.
-3. Individuals who want to follow the course is their own time. 
+2. Participants who have signed up for the workshop and want to know how to prepare their machine.
+3. Individuals who want to complete the course in their own time. 
 4. Workshop leaders and helpers who are delivering the sessions.
 
 ## Creating a new workshop 
@@ -16,7 +16,7 @@ This webpage template (and the ultimate workshop webpage) are built using Jekyll
 
 This will launch a page where you can provide some of the initial details for the repository. Specifically you need to 
 
-* You then need to check that the **_Owner_** is set to UniExeterRSE
+* Check that the **_Owner_** is set to UniExeterRSE
 * Provide a name for the workshop. Please using lowercase letters only and "-" instead of spaces (e.g. intro-to-r).
 * Select "Public" 
 
@@ -38,7 +38,7 @@ If no such box is visible, then the **Source** is probably set to None. From the
 
 ## Workshop webpage address
 
-https://uniexeterrse.github.io/<repository-name> 
+The webpage can then be found at the following address: https://uniexeterrse.github.io/repository-name 
 
 ## Editing the workshop home page
 
