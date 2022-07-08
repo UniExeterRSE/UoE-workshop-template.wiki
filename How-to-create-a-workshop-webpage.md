@@ -42,7 +42,7 @@ The webpage can then be found at the following address: https://uniexeterrse.git
 
 ## Editing the workshop home page
 
-The content of the workshop home page can be edited in the `index.md` file in the main repository folder. This can be edited directly on GitHub by clicking filename and then once the file in open, you can click the little pencil symbol in the top right corner of the file, to open edit mode. Alternatively you can clone the repository onto your computer and edit in a text editor of your choice. A review of markdown text edotors can be fond [here](https://opensource.com/article/21/10/markdown-editors).
+The content of the workshop home page can be edited in the `index.md` file in the main repository folder. This can be edited directly on GitHub by clicking filename and then once the file in open, you can click the little pencil symbol in the top right corner of the file, to open edit mode. Alternatively you can clone the repository onto your computer and edit in a text editor of your choice. A review of markdown text editors can be found [here](https://opensource.com/article/21/10/markdown-editors).
 
 
 ![Edit](https://github.com/UniExeterRSE/UoE-workshop-template/blob/main/fig/edit.png) 
@@ -67,7 +67,7 @@ Detail knowledge that will be built on in this workshop. Ideally in the form of 
 
 Each workshop is organised into a series of sessions run on consecutive weeks. Each session is made up of a number of lessons or episodes. As a rough guide an episodes should last between 20-90 mins. The course content is built from these episodes, where each episode is a page. The episodes are numbered and are then dynamic stitched together in order. By specifying the length of each episode a schedule for the workshop is also automatically introduced. The course notes (i.e. episodes) are stored in the `_episodes` folder. You will see a series of files, including `01_intro.md`. The first episode for each workshop is an Introduction. There are some core elements that will be included in the Introduction for all workshops, which are already in this file, but if you need to add some specifics then please add them to this file. 
 
-The filename for all episodes is the format XX_name.md where XX is a two digit number used to specify the order of the lessons and the name, something to easily identify the content of each episode. As well as the Introduction episode, you have the file for the second episode already provided. Change the filename to something more useful, but keep the `02_`. You can then add the content to this file as required.
+The filename for all episodes is the format XX_name.md where XX is a two digit number used to document the order of the lessons and the name, something to easily identify the content of each episode. As well as the Introduction episode, you have the file for the second episode already provided. Change the filename to something more useful, but keep the `02_`. You can then add the content to this file as required.
 
 To add new pages, create a new file in this folder, you will need to include the following at the top of each file.
 
@@ -89,6 +89,15 @@ Within this YAML header you need to edit
 * **session** change number to reflect which session this episode occurs in
 * **length** change number to reflect length (in minutes) of this episode
 
+Underneath the `---` you can add your content in markdown. 
+
+## Resources Page
+
+## Set up Page
+
+## Acknowledgements Page
+
+The page can be editted by editting the content of the `acknowledgements.md` file.  
 
 ## Further technical details
 
