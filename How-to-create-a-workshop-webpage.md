@@ -40,6 +40,10 @@ If no such box is visible, then the **Source** is probably set to None. From the
 
 The webpage can then be found at the following address: https://uniexeterrse.github.io/repository-name 
 
+## Configuring site wide settings
+
+There are some elements of the web page that are repeated on every page, such as the workshop title. These can be define globally in the _config,yml file. Specifically all the variables listed under # Basic options need to be completed.  
+
 ## Editing the workshop home page
 
 The content of the workshop home page can be edited in the `index.md` file in the main repository folder. This can be edited directly on GitHub by clicking filename and then once the file in open, you can click the little pencil symbol in the top right corner of the file, to open edit mode. Alternatively you can clone the repository onto your computer and edit in a text editor of your choice. A review of markdown text editors can be found [here](https://opensource.com/article/21/10/markdown-editors).
