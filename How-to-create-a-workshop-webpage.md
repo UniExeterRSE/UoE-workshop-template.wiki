@@ -42,7 +42,7 @@ The webpage can then be found at the following address: https://uniexeterrse.git
 
 ## Configuring site wide settings
 
-There are some elements of the web page that are repeated on every page, such as the workshop title. These can be define globally in the _config,yml file. Specifically all the variables listed under # Basic options need to be completed.  
+There are some elements of the web page that are repeated on every page, such as the workshop title. These can be define globally in the `_config,yml` file. Specifically all the variables listed under `# Basic options` need to be completed.  
 
 ## Editing the workshop home page
 
